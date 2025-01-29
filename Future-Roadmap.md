@@ -1,0 +1,5 @@
+In future steps, the app is planned to expand by introducing validation on the configuration. This process refers to validating if the expectations of the configuration will be met - currently the API that accepts the metadata security configuration can accept impossible scenarios. For example, a READ could be granted on an Individual attribute, while no READ is granted on the Individual itself. That setup itself invalidates the READ on the attribute because the user cannot reach that attribute. 
+
+As the next step, it is planned to add L3 support. The user will be allowed to directly upload his L3 configuration - attributes will be scanned from there, in case the user wants to work on permissions for attributes not already present in the metadata config. 
+
+As a final goal - the MSM app is planned to work via direct integration with the Reltio tenant. Forget about uploading any configuration files! These will be taken directly from the tenant using the corresponding Reltio APIs. All you need is a connection to your tenant.
