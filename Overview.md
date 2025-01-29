@@ -1,5 +1,3 @@
-# Overview
-
 ## Motivation
 
 The main purpose of the metadata security management tool is to simplify the process of modifying and validating an existing configuration file,
